@@ -17,8 +17,7 @@
 ### GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jenillaughlogiclabs&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://streak-stats.demolab.com/?user=jenillaughlogiclabs&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com/?user=jenillaughlogiclabs&theme=tokyonight&hide_border=true&v=2" alt="Contribution streak" />
 </p>
 
 ### Contributions
